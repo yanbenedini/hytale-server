@@ -42,4 +42,4 @@ Este repositório contém a configuração Docker para rodar um servidor customi
 ## Imagem Docker Hub
 
 A imagem deste servidor também está disponível no Docker Hub:
-`yanbenedini/hytale-server-custom:1.0.0`
+[yanbenedini/hytale-server-custom:1.0.0](https://hub.docker.com/r/yanbenedini/hytale-server-custom)
