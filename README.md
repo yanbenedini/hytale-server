@@ -1,45 +1,45 @@
 # Hytale Server Custom Docker
 
-Este repositório contém a configuração Docker para rodar um servidor customizado de Hytale.
+This repository contains the Docker configuration to run a custom Hytale server.
 
-## Pré-requisitos
+## Prerequisites
 
-- Docker e Docker Compose instalados.
-- Arquivo `hytale-downloader.zip` (necessário para a primeira inicialização).
+- Docker and Docker Compose installed.
+- `hytale-downloader.zip` file (required for the first initialization).
 
-## Estrutura de Arquivos
+## File Structure
 
-- `Dockerfile`: Configura a imagem base com Java 25.
-- `docker-compose.yml`: Define o serviço, portas e volumes.
-- `start.sh`: Script de inicialização que gerencia o download e execução do servidor.
-- `data/`: Pasta de volume para persistência de dados.
+- `Dockerfile`: Configures the base image with Java 25.
+- `docker-compose.yml`: Defines the service, ports, and volumes.
+- `start.sh`: Initialization script that manages the download and execution of the server.
+- `data/`: Volume folder for data persistence.
 
-## Como Fazer o Deploy
+## How to Deploy
 
-1. **Clone este repositório:**
+1. **Clone this repository:**
    ```bash
-   git clone <URL_DO_REPOSITORIO>
+   git clone https://github.com/yanbenedini/hytale-server.git
    cd hytale-server
    ```
 
-2. **Prepare os arquivos necessários:**
-   Coloque o arquivo `hytale-downloader.zip` dentro da pasta `data/`.
+2. **Prepare the necessary files:**
+   Place the `hytale-downloader.zip` file inside the `data/` folder.
 
-3. **Construa e suba o servidor:**
+3. **Build and start the server:**
    ```bash
    docker-compose up -d --build
    ```
 
-4. **Acesse o console (opcional):**
+4. **Access the console (optional):**
    ```bash
    docker attach hytale_server
    ```
-   *(Pressione `Ctrl + P` seguido de `Ctrl + Q` para sair sem parar o servidor)*
+   *(Press `Ctrl + P` followed by `Ctrl + Q` to exit without stopping the server)*
 
-5. **Portas:**
-   O servidor utiliza a porta `5520/udp`. Certifique-se de que ela está aberta no seu firewall.
+5. **Ports:**
+   The server uses port `5520/udp`. Make sure it is open in your firewall.
 
-## Imagem Docker Hub
+## Docker Hub Image
 
-A imagem deste servidor também está disponível no Docker Hub:
+The image for this server is also available on Docker Hub:
 [yanbenedini/hytale-server-custom:1.0.0](https://hub.docker.com/r/yanbenedini/hytale-server-custom)
