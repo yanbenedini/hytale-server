@@ -1,0 +1,12 @@
+services:
+  hytale:
+    build: .
+    image: hytale-server-custom
+    container_name: hytale_server
+    ports:
+      - "5520:5520/udp"  # Porta padrão do Hytale (UDP)
+    volumes:
+      - ./data:/data     # Persistência dos dados (mundo, configs, logs)
+    stdin_open: true     # Permite interagir com o console depois
+    tty: true            # Permite interagir com o console depois
+    restart: unless-stopped
